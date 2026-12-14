@@ -408,7 +408,7 @@ class Studio:
         self.q=queue.Queue(); self.proc=None; self.busy=False; self.image=None; self.preview=None
         self.annotations=[]; self.anchor=None; self.temp=None; self.image_path=None
         self.images=[]; self.runs=0; self.settings=load_settings()
-        self.lang = 'en' if self.settings.get('language') == 'en' else 'pl'
+        self.lang = 'pl' if self.settings.get('language') == 'pl' else 'en'
         self.labels = {}
         self.check_result = ()
         self.language = tk.StringVar(value=LANGUAGES[self.lang])
