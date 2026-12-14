@@ -1,9 +1,15 @@
 # ScanRuler AI Studio v0.6
 
+**Polski** · [English](README.en.md)
+
 [![Postaw mi kawę](assets/buycoffee.svg)](https://buycoffee.to/mziemb)
 
 ## Start
 Uruchom `start_windows.bat`. ScanRuler otwórz na https://scanruler.com/ w przeglądarce, wczytaj STL lub projekt. Codex CLI musi być zalogowany do ChatGPT Plus, a `scanruler` MCP skonfigurowany.
+
+## Język aplikacji
+
+W prawym górnym rogu wybierz **Język → English** lub **Language → Polski**. Zmiana działa od razu i obejmuje także kolejne instrukcje dla Codexa. Program zapamiętuje wybór. Własny tekst, obrazy, oznaczenia i sesja pozostają bez zmian. Wcześniejsze wpisy dziennika, komunikaty zewnętrznych narzędzi i okna systemowe mogą zachować pierwotny język.
 
 ## Nowości
 - **Tryb standardowy** (domyślny): zachowuje sandbox Codex; nieinteraktywny `codex exec` może automatycznie odrzucić narzędzia MCP wymagające zgody.
@@ -19,3 +25,4 @@ Uruchom `start_windows.bat`. ScanRuler otwórz na https://scanruler.com/ w przeg
 - Kontynuacja sesji i limit uruchomień nie gwarantują twardego limitu wywołań GPT.
 - STOP nie cofa zmian już zapisanych przez MCP.
 - AI Studio nie uruchamia lokalnej kopii ScanRuler; łączy się z ScanRuler w przeglądarce przez lokalny serwer MCP.
+
