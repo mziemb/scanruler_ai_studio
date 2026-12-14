@@ -1,5 +1,7 @@
 # ScanRuler AI Studio v0.6
 
+[![Postaw mi kawę](assets/buycoffee.svg)](https://buycoffee.to/mziemb)
+
 ## Start
 Uruchom `start_windows.bat`. ScanRuler otwórz na https://scanruler.com/ w przeglądarce, wczytaj STL lub projekt. Codex CLI musi być zalogowany do ChatGPT Plus, a `scanruler` MCP skonfigurowany.
 
