@@ -1,4 +1,4 @@
-# ScanRuler AI Studio v0.6
+# ScanRuler AI Studio v0.6.1
 
 **English** · [Polski](README.md)
 
@@ -10,7 +10,7 @@ ScanRuler AI Studio is an independent Windows desktop app that connects Codex CL
 
 1. Install Python with Tkinter and the Windows `py` launcher. Make sure Codex CLI is on your PATH, sign in, and configure the `scanruler` MCP server. See the [ScanRuler project](https://github.com/CNCKitchen/ScanRuler) for setup instructions.
 2. Run `start_windows.bat`. The launcher installs Pillow from `requirements.txt` and starts AI Studio.
-3. In the top-right **Język** menu, select **English**. The first launch defaults to Polish. The app remembers your choice and preserves any instructions you wrote yourself.
+3. English is the default on first launch. To switch to Polish, choose **Language → Polski** in the top-right corner. To switch back, choose **Język → English**. The app remembers your choice and preserves any instructions you wrote yourself.
 4. Click **Open ScanRuler** and load an STL, OBJ or saved project in the browser. AI Studio uses the model open in that tab.
 5. Click **Check setup** to look for Codex and the MCP configuration. **Run live MCP test (Codex)** checks the actual connection and may use your Codex allowance.
 6. Enter your instructions. Choose **Save instructions and images without running** to inspect the generated prompt, or **Run Codex with current instructions** to start.
