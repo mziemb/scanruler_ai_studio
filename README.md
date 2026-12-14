@@ -1,4 +1,4 @@
-# ScanRuler AI Studio v0.6
+# ScanRuler AI Studio v0.6.1
 
 **Polski** · [English](README.en.md)
 
@@ -9,7 +9,7 @@ Uruchom `start_windows.bat`. ScanRuler otwórz na https://scanruler.com/ w przeg
 
 ## Język aplikacji
 
-W prawym górnym rogu wybierz **Język → English** lub **Language → Polski**. Zmiana działa od razu i obejmuje także kolejne instrukcje dla Codexa. Program zapamiętuje wybór. Własny tekst, obrazy, oznaczenia i sesja pozostają bez zmian. Wcześniejsze wpisy dziennika, komunikaty zewnętrznych narzędzi i okna systemowe mogą zachować pierwotny język.
+Przy pierwszym uruchomieniu aplikacja domyślnie używa języka angielskiego. Aby włączyć polski, wybierz **Language → Polski** w prawym górnym rogu. Aby wrócić do angielskiego, wybierz **Język → English**. Zmiana działa od razu i obejmuje także kolejne instrukcje dla Codexa. Program zapamiętuje wybór. Własny tekst, obrazy, oznaczenia i sesja pozostają bez zmian. Wcześniejsze wpisy dziennika, komunikaty zewnętrznych narzędzi i okna systemowe mogą zachować pierwotny język.
 
 ## Nowości
 - **Tryb standardowy** (domyślny): zachowuje sandbox Codex; nieinteraktywny `codex exec` może automatycznie odrzucić narzędzia MCP wymagające zgody.
